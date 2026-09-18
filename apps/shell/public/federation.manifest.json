@@ -1,0 +1,9 @@
+{
+	"agents": "http://localhost:4205/remoteEntry.json",
+	"ai": "http://localhost:4201/remoteEntry.json",
+	"api": "http://localhost:4200/remoteEntry.json",
+	"llm": "http://localhost:4202/remoteEntry.json",
+	"mcp": "http://localhost:4204/remoteEntry.json",
+	"rag": "http://localhost:4203/remoteEntry.json",
+	"shop": "http://localhost:4200/remoteEntry.json"
+}
