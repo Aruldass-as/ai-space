@@ -1,0 +1,452 @@
+<div class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+  <!-- Customer Portal Header -->
+  <header
+    class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant h-16 px-gutter-lg flex items-center justify-between gap-gutter-md"
+  >
+    <div class="flex items-center gap-gutter-md">
+      <a
+        routerLink="/"
+        class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
+      >
+        <span
+          class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center"
+        >
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true"
+            >terminal</span
+          >
+        </span>
+        <span
+          data-design-text-token="headline-sm"
+          class="font-headline text-headline-sm text-on-surface"
+          >FDE apps</span
+        >
+      </a>
+
+      <span class="h-5 w-px bg-outline-variant" aria-hidden="true"></span>
+
+      <span
+        data-design-text-token="label-md"
+        class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-md"
+        >Customer Portal</span
+      >
+    </div>
+
+    <div class="flex items-center gap-gutter-sm">
+      <div
+        class="hidden sm:flex items-center gap-2 pr-2 border-r border-outline-variant"
+      >
+        <span
+          class="w-8 h-8 rounded-full bg-surface-container text-primary font-label text-label-lg flex items-center justify-center border border-outline-variant"
+          >MV</span
+        >
+        <div class="leading-tight">
+          <p
+            data-design-text-token="label-md"
+            class="font-label text-label-md text-on-surface"
+          >
+            Marcus Vance
+          </p>
+          <p
+            data-design-text-token="label-md"
+            class="font-label text-label-md text-on-surface-variant"
+          >
+            Acorn Logistics
+          </p>
+        </div>
+      </div>
+      <a
+        routerLink="/login"
+        class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded border border-outline-variant bg-surface-container-lowest font-label text-label-md text-error hover:bg-error-container transition-colors duration-state-change"
+      >
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true"
+          >logout</span
+        >
+        <span data-design-text-token="label-md">Logout</span>
+      </a>
+    </div>
+  </header>
+
+  <main
+    class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg"
+  >
+    <!-- Page Header -->
+    <header class="flex flex-wrap items-end justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1
+          data-design-text-token="headline-lg"
+          class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface"
+        >
+          Project Details &amp; Progress
+        </h1>
+        <p
+          data-design-text-token="body-md"
+          class="font-body text-body-md text-on-surface-variant"
+        >
+          Enter detailed project requirements, update milestone progress, and
+          add notes or links for your engineering team.
+        </p>
+      </div>
+      <a
+        routerLink="/build-for-business"
+        data-component-id="button-secondary"
+        data-component-type="button"
+        data-component-variant="secondary"
+        class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change"
+      >
+        <span
+          class="material-symbols-outlined text-[18px] text-primary"
+          aria-hidden="true"
+          >business_center</span
+        >
+        <span data-design-text-token="label-lg">Build for Business</span>
+      </a>
+    </header>
+
+    <!-- Two-Column Layout -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left Column: Customer Form for Detailed Project Details, Progress & Adding Details -->
+      <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <!-- Card 1: Detailed Project Details Form -->
+        <form
+          id="project-details-form"
+          (submit)="saveProject($event)"
+          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md"
+        >
+          <div
+            class="flex items-center justify-between gap-2 border-b border-outline-variant pb-gutter-sm"
+          >
+            <h2
+              data-design-text-token="headline-sm"
+              class="font-headline text-headline-sm text-on-surface"
+            >
+              1. Detailed Project Details
+            </h2>
+            <span
+              data-design-text-token="label-md"
+              class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-md"
+              >Editable</span
+            >
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface"
+                >Project title</span
+              >
+              <input
+                id="cust-project-title"
+                type="text"
+                value="AI Dispatch &amp; Route Optimizer"
+                required
+                class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
+              />
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface"
+                >Target launch date</span
+              >
+              <input
+                id="cust-target-date"
+                type="date"
+                value="2027-01-18"
+                class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
+              />
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span
+              data-design-text-token="label-md"
+              class="font-label text-label-md text-on-surface"
+              >Detailed project scope &amp; requirements</span
+            >
+            <textarea
+              id="cust-project-scope"
+              rows="4"
+              required
+              class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
+            >
+Build a real-time fleet dispatch dashboard that ingests GPS telemetry from 120 delivery trucks, predicts route delays using historical traffic data, and recommends optimal re-routing via an AI dispatch copilot.</textarea>
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface"
+                >Required integrations / stack</span
+              >
+              <input
+                id="cust-project-stack"
+                type="text"
+                value="TypeScript, Next.js, PostgreSQL, OpenAI SDK"
+                class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
+              />
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface"
+                >Current phase</span
+              >
+              <select
+                id="cust-project-phase"
+                class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
+              >
+                <option value="Discovery">Discovery</option>
+                <option value="In Progress" selected>In Progress</option>
+                <option value="In Review">In Review</option>
+                <option value="Deployed">Deployed</option>
+              </select>
+            </label>
+          </div>
+
+          <div
+            id="save-project-status"
+            [hidden]="!projectSaved()"
+            class="p-3 rounded bg-success-container text-on-success-container font-label text-label-md flex items-center gap-gutter-xs"
+          >
+            <span
+              class="material-symbols-outlined text-[18px]"
+              aria-hidden="true"
+              >check_circle</span
+            >
+            <span
+              >Project details saved and synced with your delivery team.</span
+            >
+          </div>
+
+          <div class="flex justify-end pt-gutter-xs">
+            <button
+              type="submit"
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change"
+            >
+              <span
+                class="material-symbols-outlined text-[18px]"
+                aria-hidden="true"
+                >save</span
+              >
+              <span data-design-text-token="label-lg"
+                >Save project details</span
+              >
+            </button>
+          </div>
+        </form>
+
+        <!-- Card 2: Progress & Milestones -->
+        <section
+          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md"
+        >
+          <div
+            class="flex items-center justify-between gap-2 border-b border-outline-variant pb-gutter-sm"
+          >
+            <h2
+              data-design-text-token="headline-sm"
+              class="font-headline text-headline-sm text-on-surface"
+            >
+              2. Project Progress
+            </h2>
+            <span
+              id="overall-pct-badge"
+              data-design-text-token="label-md"
+              class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-md tabular-nums"
+              >{{ overallProgress() }}% complete</span
+            >
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <label
+                for="progress-slider"
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface-variant"
+                >Overall completion</label
+              >
+              <span
+                id="slider-pct-label"
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-primary tabular-nums"
+                >{{ overallProgress() }}%</span
+              >
+            </div>
+            <input
+              id="progress-slider"
+              type="range"
+              min="0"
+              max="100"
+              [value]="overallProgress()"
+              class="w-full accent-primary cursor-pointer"
+              (input)="updateProgress($event)"
+            />
+          </div>
+
+          <div id="cust-milestones-list" class="flex flex-col gap-2.5">
+            @for (milestone of milestones(); track milestone.name; let i =
+            $index) {
+            <div
+              class="p-3 rounded-md border border-outline-variant bg-surface-container-low flex flex-col gap-2"
+            >
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-lg text-on-surface"
+                  >{{ milestone.name }}</span
+                >
+                <select
+                  [value]="milestone.status"
+                  class="px-2 py-1 rounded border border-outline-variant bg-surface-container-lowest font-label text-label-md text-on-surface"
+                  (change)="updateMilestoneStatus(i, $event)"
+                >
+                  <option value="Completed">Completed</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Scheduled">Scheduled</option>
+                </select>
+              </div>
+              <div class="flex items-center gap-3">
+                <div
+                  class="flex-1 h-1.5 rounded-full bg-surface-container overflow-hidden"
+                >
+                  <div
+                    class="h-full bg-primary rounded-full"
+                    [style.width.%]="milestone.pct"
+                  ></div>
+                </div>
+                <span
+                  class="font-label text-label-md text-on-surface-variant tabular-nums w-9 text-right"
+                  >{{ milestone.pct }}%</span
+                >
+              </div>
+            </div>
+            }
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: Live Summary, Payment Status & Added Details Feed -->
+      <aside
+        class="lg:col-span-5 flex flex-col gap-gutter-md lg:sticky lg:top-20"
+      >
+        <!-- Live Project Overview Card -->
+        <section
+          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md"
+        >
+          <div
+            class="flex items-start justify-between gap-2 border-b border-outline-variant pb-gutter-sm"
+          >
+            <div>
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-primary uppercase tracking-wider"
+                >Acorn Logistics</span
+              >
+              <h2
+                id="summary-title"
+                data-design-text-token="headline-sm"
+                class="font-headline text-headline-sm text-on-surface mt-0.5"
+              >
+                {{ summaryTitle() }}
+              </h2>
+            </div>
+            <span
+              id="summary-phase-pill"
+              data-design-text-token="label-md"
+              class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-md shrink-0"
+              >{{ summaryPhase() }}</span
+            >
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div
+              class="p-3 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-0.5"
+            >
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface-variant"
+                >Payment status</span
+              >
+              <span
+                data-design-text-token="title-md"
+                class="font-headline text-title-md text-on-surface"
+                >Paid</span
+              >
+              <span
+                data-design-text-token="body-sm"
+                class="font-body text-body-sm text-on-surface-variant tabular-nums"
+                >$28,000 of $28,000</span
+              >
+            </div>
+            <div
+              class="p-3 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-0.5"
+            >
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface-variant"
+                >Account lead</span
+              >
+              <span
+                data-design-text-token="title-md"
+                class="font-headline text-title-md text-on-surface"
+                >Elena Rostova</span
+              >
+              <span
+                id="summary-launch"
+                data-design-text-token="body-sm"
+                class="font-body text-body-sm text-on-surface-variant"
+                >Launch: {{ summaryLaunch() }}</span
+              >
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-on-surface-variant"
+                >Overall progress</span
+              >
+              <span
+                id="summary-pct-text"
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-primary tabular-nums"
+                >{{ overallProgress() }}%</span
+              >
+            </div>
+            <div
+              class="w-full h-2 rounded-full bg-surface-container overflow-hidden"
+            >
+              <div
+                id="summary-pct-bar"
+                class="h-full bg-primary rounded-full"
+                [style.width.%]="overallProgress()"
+              ></div>
+            </div>
+          </div>
+
+          <div
+            class="pt-gutter-xs border-t border-outline-variant flex flex-col gap-1"
+          >
+            <span
+              data-design-text-token="label-md"
+              class="font-label text-label-md text-on-surface-variant"
+              >Scope summary</span
+            >
+            <p
+              id="summary-scope"
+              data-design-text-token="body-sm"
+              class="font-body text-body-sm text-on-surface"
+            >
+              {{ summaryScope() }}
+            </p>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+</div>

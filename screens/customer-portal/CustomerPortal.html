@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Portal — Project Details — FDE apps</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="381e4c4c7ca92e07===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0037B0',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1D4ED8',
+        'on-primary-container': '#CAD3FF',
+        'secondary': '#904D00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FE932C',
+        'on-secondary-container': '#663500',
+        'tertiary': '#7F2500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#A73400',
+        'on-tertiary-container': '#FFC9B7',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#E0E1F4',
+        'on-surface-variant': '#434655',
+        'outline': '#747686',
+        'outline-variant': '#C4C5D7',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'inverse-primary': '#B7C4FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'code': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'code-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'panel-toggle': '200ms',
+        'menu-open': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-toggle': '0ms',
+        'menu-open': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'panel-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
+        'menu-open': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&amp;family=Geist:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Customer Portal Header -->
+  <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant h-16 px-gutter-lg flex items-center justify-between gap-gutter-md">
+    <div class="flex items-center gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+        </span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">FDE apps</span>
+      </a>
+
+      <span class="h-5 w-px bg-outline-variant" aria-hidden="true"></span>
+
+      <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-md">Customer Portal</span>
+    </div>
+
+    <div class="flex items-center gap-gutter-sm">
+      <div class="hidden sm:flex items-center gap-2 pr-2 border-r border-outline-variant">
+        <span class="w-8 h-8 rounded-full bg-surface-container text-primary font-label text-label-lg flex items-center justify-center border border-outline-variant">MV</span>
+        <div class="leading-tight">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Marcus Vance</p>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Acorn Logistics</p>
+        </div>
+      </div>
+      <a href="../login/Login.html" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded border border-outline-variant bg-surface-container-lowest font-label text-label-md text-error hover:bg-error-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">logout</span>
+        <span data-design-text-token="label-md">Logout</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Page Header -->
+    <header class="flex flex-wrap items-end justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Project Details &amp; Progress</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          Enter detailed project requirements, update milestone progress, and add notes or links for your engineering team.
+        </p>
+      </div>
+      <a href="../build-for-business/BuildForBusiness.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">business_center</span>
+        <span data-design-text-token="label-lg">Build for Business</span>
+      </a>
+    </header>
+
+    <!-- Two-Column Layout -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Column: Customer Form for Detailed Project Details, Progress & Adding Details -->
+      <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+        <!-- Card 1: Detailed Project Details Form -->
+        <form id="project-details-form" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-2 border-b border-outline-variant pb-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">1. Detailed Project Details</h2>
+            <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-md">Editable</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Project title</span>
+              <input id="cust-project-title" type="text" value="AI Dispatch &amp; Route Optimizer" required class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Target launch date</span>
+              <input id="cust-target-date" type="date" value="2027-01-18" class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Detailed project scope &amp; requirements</span>
+            <textarea id="cust-project-scope" rows="4" required class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">Build a real-time fleet dispatch dashboard that ingests GPS telemetry from 120 delivery trucks, predicts route delays using historical traffic data, and recommends optimal re-routing via an AI dispatch copilot.</textarea>
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Required integrations / stack</span>
+              <input id="cust-project-stack" type="text" value="TypeScript, Next.js, PostgreSQL, OpenAI SDK" class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Current phase</span>
+              <select id="cust-project-phase" class="w-full px-3 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="Discovery">Discovery</option>
+                <option value="In Progress" selected>In Progress</option>
+                <option value="In Review">In Review</option>
+                <option value="Deployed">Deployed</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="save-project-status" hidden class="p-3 rounded bg-success-container text-on-success-container font-label text-label-md flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+            <span>Project details saved and synced with your delivery team.</span>
+          </div>
+
+          <div class="flex justify-end pt-gutter-xs">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+              <span data-design-text-token="label-lg">Save project details</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Card 2: Progress & Milestones -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-2 border-b border-outline-variant pb-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">2. Project Progress</h2>
+            <span id="overall-pct-badge" data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-md tabular-nums">74% complete</span>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <label for="progress-slider" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Overall completion</label>
+              <span id="slider-pct-label" data-design-text-token="label-md" class="font-label text-label-md text-primary tabular-nums">74%</span>
+            </div>
+            <input id="progress-slider" type="range" min="0" max="100" value="74" class="w-full accent-primary cursor-pointer">
+          </div>
+
+          <div id="cust-milestones-list" class="flex flex-col gap-2.5">
+            <!-- Populated via JS -->
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Column: Live Summary, Payment Status & Added Details Feed -->
+      <aside class="lg:col-span-5 flex flex-col gap-gutter-md lg:sticky lg:top-20">
+
+        <!-- Live Project Overview Card -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-2 border-b border-outline-variant pb-gutter-sm">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary uppercase tracking-wider">Acorn Logistics</span>
+              <h2 id="summary-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mt-0.5">AI Dispatch &amp; Route Optimizer</h2>
+            </div>
+            <span id="summary-phase-pill" data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-md shrink-0">In Progress</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="p-3 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-0.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Payment status</span>
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Paid</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">$28,000 of $28,000</span>
+            </div>
+            <div class="p-3 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-0.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Account lead</span>
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Elena Rostova</span>
+              <span id="summary-launch" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Launch: 2027-01-18</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Overall progress</span>
+              <span id="summary-pct-text" data-design-text-token="label-md" class="font-label text-label-md text-primary tabular-nums">74%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+              <div id="summary-pct-bar" class="h-full bg-primary rounded-full" style="width: 74%"></div>
+            </div>
+          </div>
+
+          <div class="pt-gutter-xs border-t border-outline-variant flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Scope summary</span>
+            <p id="summary-scope" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">
+              Build a real-time fleet dispatch dashboard that ingests GPS telemetry from 120 delivery trucks, predicts route delays using historical traffic data, and recommends optimal re-routing via an AI dispatch copilot.
+            </p>
+          </div>
+        </section>
+
+      </aside>
+    </section>
+  </main>
+
+  <script>
+    const milestones = [
+      { name: '1. Discovery & System Architecture', pct: 100, status: 'Completed' },
+      { name: '2. Core Routing API & Postgres Schema', pct: 100, status: 'Completed' },
+      { name: '3. AI Dispatch Copilot & Live Map UI', pct: 75, status: 'In Progress' },
+      { name: '4. Cloud Deployment & Team Handover', pct: 20, status: 'Scheduled' }
+    ];
+
+    const milestonesListEl = document.getElementById('cust-milestones-list');
+    const progressSlider = document.getElementById('progress-slider');
+    const sliderPctLabel = document.getElementById('slider-pct-label');
+    const overallPctBadge = document.getElementById('overall-pct-badge');
+    const summaryPctText = document.getElementById('summary-pct-text');
+    const summaryPctBar = document.getElementById('summary-pct-bar');
+
+    function renderMilestones() {
+      milestonesListEl.innerHTML = milestones.map((m, idx) => `
+        <div class="p-3 rounded-md border border-outline-variant bg-surface-container-low flex flex-col gap-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-label text-label-lg text-on-surface">${m.name}</span>
+            <select data-ms-idx="${idx}" class="ms-status-select px-2 py-1 rounded border border-outline-variant bg-surface-container-lowest font-label text-label-md text-on-surface">
+              <option value="Completed" ${m.status === 'Completed' ? 'selected' : ''}>Completed</option>
+              <option value="In Progress" ${m.status === 'In Progress' ? 'selected' : ''}>In Progress</option>
+              <option value="Scheduled" ${m.status === 'Scheduled' ? 'selected' : ''}>Scheduled</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="flex-1 h-1.5 rounded-full bg-surface-container overflow-hidden">
+              <div class="h-full bg-primary rounded-full" style="width: ${m.pct}%"></div>
+            </div>
+            <span class="font-label text-label-md text-on-surface-variant tabular-nums w-9 text-right">${m.pct}%</span>
+          </div>
+        </div>
+      `).join('');
+
+      milestonesListEl.querySelectorAll('.ms-status-select').forEach((sel) => {
+        sel.addEventListener('change', () => {
+          const idx = Number(sel.dataset.msIdx);
+          milestones[idx].status = sel.value;
+          if (sel.value === 'Completed') milestones[idx].pct = 100;
+          else if (sel.value === 'Scheduled') milestones[idx].pct = 20;
+          else if (milestones[idx].pct === 100) milestones[idx].pct = 75;
+          const avg = Math.round(milestones.reduce((s, item) => s + item.pct, 0) / milestones.length);
+          updateProgressDisplay(avg);
+          renderMilestones();
+        });
+      });
+    }
+
+    function updateProgressDisplay(val) {
+      progressSlider.value = val;
+      sliderPctLabel.textContent = `${val}%`;
+      overallPctBadge.textContent = `${val}% complete`;
+      summaryPctText.textContent = `${val}%`;
+      summaryPctBar.style.width = `${val}%`;
+    }
+
+    progressSlider.addEventListener('input', (e) => {
+      updateProgressDisplay(e.target.value);
+    });
+
+    document.getElementById('project-details-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('summary-title').textContent = document.getElementById('cust-project-title').value.trim();
+      document.getElementById('summary-scope').textContent = document.getElementById('cust-project-scope').value.trim();
+      document.getElementById('summary-phase-pill').textContent = document.getElementById('cust-project-phase').value;
+      document.getElementById('summary-launch').textContent = `Launch: ${document.getElementById('cust-target-date').value}`;
+      document.getElementById('save-project-status').removeAttribute('hidden');
+    });
+
+    renderMilestones();
+  </script>
+
+
+</body></html>
