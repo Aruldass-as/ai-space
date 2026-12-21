@@ -24,7 +24,7 @@ describe('CourseDetails', () => {
   it('should render the Course Details heading', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('h1')?.textContent).toContain(
-      'Full-Stack TypeScript & React',
+      'Learn FDE Engineering',
     );
   });
 });

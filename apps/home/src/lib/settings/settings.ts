@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -7,4 +7,10 @@ import { RouterLink } from '@angular/router';
   templateUrl: './settings.html',
   styleUrl: './settings.css',
 })
-export class Settings {}
+export class Settings {
+  protected readonly activeTab = signal<'profile' | 'payment'>('profile');
+
+  protected selectTab(tab: 'profile' | 'payment'): void {
+    this.activeTab.set(tab);
+  }
+}

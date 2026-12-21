@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 
 @Component({
@@ -9,6 +9,11 @@ import { Router, RouterLink } from '@angular/router';
 })
 export class Login {
   private readonly router = inject(Router);
+  protected readonly passwordVisible = signal(false);
+
+  togglePassword(): void {
+    this.passwordVisible.update((visible) => !visible);
+  }
 
   onSubmit(event: Event): void {
     event.preventDefault();

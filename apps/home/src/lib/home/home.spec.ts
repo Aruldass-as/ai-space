@@ -1,5 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { afterEach, vi } from 'vitest';
 import { Home } from './home';
 
 describe('Home', () => {
@@ -49,4 +50,31 @@ describe('Home', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('a[href="/login"]')).toBeTruthy();
   });
+
+  it('should automatically advance to the next slide', () => {
+    fixture.destroy();
+    vi.useFakeTimers();
+
+    fixture = TestBed.createComponent(Home);
+    fixture.detectChanges();
+
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.querySelector('#hero-slide-title')?.textContent).toContain(
+      'Customer Discovery',
+    );
+
+    vi.advanceTimersByTime(4500);
+    fixture.detectChanges();
+
+    expect(compiled.querySelector('#hero-slide-title')?.textContent).toContain(
+      'Solution Architecture',
+    );
+    expect(compiled.querySelector('#hero-slide-step')?.textContent).toContain(
+      '02 / 08',
+    );
+  });
+});
+
+afterEach(() => {
+  vi.useRealTimers();
 });

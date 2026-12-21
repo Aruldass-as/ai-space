@@ -1,228 +1,89 @@
 <div class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
-  <!-- Top Navigation (matches Home & Course Details) -->
-  <header
-    class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant"
-  >
-    <div
-      class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md"
-    >
-      <a
-        routerLink="/"
-        class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
-      >
-        <span
-          class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center"
-        >
-          <span class="material-symbols-outlined text-[20px]" aria-hidden="true"
-            >terminal</span
-          >
+<!-- Top Navigation (matches Home & Course Details) -->
+  <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a routerLink="/" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <span class="w-9 h-9 rounded-md bg-surface-container flex items-center justify-center">
+          <svg width="22" height="26" viewBox="0 0 100 112" fill="none" aria-hidden="true">
+            <polygon points="50,2 96,28 73,41 50,28 27,41 4,28" fill="#1D3853"></polygon>
+            <polygon points="4,28 27,41 27,68 50,81 50,110 4,84" fill="#0F2135"></polygon>
+            <polygon points="96,28 96,84 50,110 50,81 73,68 73,41" fill="#2C5278"></polygon>
+            <polygon points="27,41 50,28 50,55 27,68" fill="#2C5278"></polygon>
+            <polygon points="50,28 73,41 73,68 50,55" fill="#0F2135"></polygon>
+            <polygon points="27,68 50,55 73,68 50,81" fill="#1D3853"></polygon>
+          </svg>
         </span>
-        <span
-          data-design-text-token="headline-sm"
-          class="font-headline text-headline-sm text-on-surface"
-          >FDE apps</span
-        >
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm font-semibold lowercase tracking-wide text-on-surface">fde apps</span>
       </a>
 
-      <nav
-        aria-label="Primary navigation"
-        class="hidden md:flex items-center gap-gutter-lg"
-      >
-        <a
-          routerLink="/"
-          fragment="tracks"
-          class="font-label text-label-lg text-primary transition-colors duration-state-change"
-          >Courses</a
-        >
-        <a
-          routerLink="/"
-          fragment="company"
-          class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
-          >Company</a
-        >
-        <a
-          href="../main-workspace/MainWorkspace.html"
-          class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
-          >Workspace</a
-        >
-      </nav>
-
       <div class="flex items-center gap-gutter-sm">
-        <a
-          href="../login/Login.html"
-          data-component-id="button-secondary"
-          data-component-type="button"
-          data-component-variant="secondary"
-          class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change"
-        >
+        <a routerLink="/login" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Log in</span>
         </a>
-        <a
-          href="../signup/Signup.html"
-          data-component-id="button-primary"
-          data-component-type="button"
-          data-component-variant="primary"
-          class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change"
-        >
+        <a routerLink="/signup" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Sign up</span>
         </a>
       </div>
     </div>
   </header>
 
-  <main
-    class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl"
-  >
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
     <!-- Breadcrumb Back Link -->
     <div>
-      <a
-        routerLink="/"
-        fragment="tracks"
-        class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
-      >
-        <span class="material-symbols-outlined text-[18px]" aria-hidden="true"
-          >arrow_back</span
-        >
+      <a routerLink="/" fragment="tracks" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
         <span data-design-text-token="label-lg">Back to home</span>
       </a>
     </div>
 
     <!-- Business Solutions Hero: Title with Description Below -->
-    <section
-      class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start"
-    >
+    <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
       <div class="lg:col-span-8 flex flex-col gap-gutter-md">
         <div class="flex flex-wrap items-center gap-gutter-sm">
-          <span
-            data-design-text-token="label-md"
-            class="px-2.5 py-1 rounded-full bg-surface-container text-secondary font-label text-label-md"
-            >02 · Business Solutions</span
-          >
-          <span
-            data-design-text-token="label-md"
-            class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-md"
-            >Startups &amp; Enterprise</span
-          >
+          <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-surface-container text-secondary font-label text-label-md">02 · Business Solutions</span>
+          <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-md">Startups &amp; Enterprise</span>
         </div>
 
         <!-- Page Title -->
-        <h1
-          data-design-text-token="headline-lg"
-          class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance"
-        >
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
           Build for Business
         </h1>
 
         <!-- Description directly below Title -->
-        <p
-          data-design-text-token="body-lg"
-          class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty"
-        >
-          We turn customer requirements into production-ready
-          applications—combining custom software engineering, AI &amp; ML
-          integration, resilient system architecture, and managed cloud
-          deployment.
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+          We turn customer requirements into production-ready applications—combining custom software engineering, AI &amp; ML integration, resilient system architecture, and managed cloud deployment.
         </p>
 
         <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
-          <a
-            href="../signup/Signup.html"
-            data-component-id="button-primary"
-            data-component-type="button"
-            data-component-variant="primary"
-            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change"
-          >
+          <a routerLink="/signup" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
             <span data-design-text-token="label-lg">Start Your Project</span>
-            <span
-              class="material-symbols-outlined text-[18px]"
-              aria-hidden="true"
-              >arrow_forward</span
-            >
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
           </a>
-          <a
-            routerLink="/course-details"
-            data-component-id="button-secondary"
-            data-component-type="button"
-            data-component-variant="secondary"
-            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change"
-          >
+          <a routerLink="/course-details" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
             <span data-design-text-token="label-lg">Explore FDE Learning</span>
           </a>
         </div>
       </div>
 
       <!-- Engagement Specifications Box -->
-      <aside
-        class="lg:col-span-4 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md"
-      >
-        <h2
-          data-design-text-token="title-md"
-          class="font-title text-title-md text-on-surface"
-        >
-          Engagement overview
-        </h2>
+      <aside class="lg:col-span-4 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Engagement overview</h2>
         <dl class="flex flex-col gap-gutter-sm">
-          <div
-            class="flex items-center justify-between py-2 border-b border-outline-variant"
-          >
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Delivery model
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface"
-            >
-              Dedicated FDE Pod
-            </dd>
+          <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Delivery model</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Dedicated FDE Pod</dd>
           </div>
-          <div
-            class="flex items-center justify-between py-2 border-b border-outline-variant"
-          >
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Typical timeline
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface tabular-nums"
-            >
-              4–12 weeks
-            </dd>
+          <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Typical timeline</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">4–12 weeks</dd>
           </div>
-          <div
-            class="flex items-center justify-between py-2 border-b border-outline-variant"
-          >
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Architecture lead
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface"
-            >
-              Staff FDE Engineers
-            </dd>
+          <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Architecture lead</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Staff FDE Engineers</dd>
           </div>
           <div class="flex items-center justify-between py-2">
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Cloud targets
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface"
-            >
-              AWS / GCP / Azure
-            </dd>
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cloud targets</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">AWS / GCP / Azure</dd>
           </div>
         </dl>
       </aside>
@@ -231,139 +92,54 @@
     <!-- Capabilities & Delivery Phases -->
     <section class="flex flex-col gap-gutter-md">
       <div>
-        <h2
-          data-design-text-token="headline-md"
-          class="font-headline text-headline-md text-on-surface"
-        >
-          Capabilities &amp; Delivery Phases
-        </h2>
-        <p
-          data-design-text-token="body-md"
-          class="font-body text-body-md text-on-surface-variant mt-1"
-        >
-          End-to-end engineering from initial product specification to scalable
-          cloud production.
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Capabilities &amp; Delivery Phases</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">
+          End-to-end engineering from initial product specification to scalable cloud production.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-secondary"
-              >Phase 01</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant"
-              >Web &amp; Internal Tools</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Phase 01</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Web &amp; Internal Tools</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            Custom Application Development
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            Full-stack TypeScript web apps, customer portals, and internal
-            operations dashboards tailored to your workflows.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Custom Application Development</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Full-stack TypeScript web apps, customer portals, and internal operations dashboards tailored to your workflows.
           </p>
         </article>
 
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-secondary"
-              >Phase 02</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant"
-              >LLM &amp; RAG Pipelines</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Phase 02</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">LLM &amp; RAG Pipelines</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            AI &amp; ML Integration
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            Production retrieval-augmented generation, structured tool-calling
-            agents, and automated evaluation harnesses.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">AI &amp; ML Integration</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Production retrieval-augmented generation, structured tool-calling agents, and automated evaluation harnesses.
           </p>
         </article>
 
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-secondary"
-              >Phase 03</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant"
-              >APIs &amp; Data Layer</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Phase 03</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">APIs &amp; Data Layer</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            System Architecture
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            High-throughput service boundaries, PostgreSQL schema and index
-            design, and fault-tolerant async job queues.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">System Architecture</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            High-throughput service boundaries, PostgreSQL schema and index design, and fault-tolerant async job queues.
           </p>
         </article>
 
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-secondary"
-              >Phase 04</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant"
-              >CI/CD &amp; Observability</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Phase 04</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">CI/CD &amp; Observability</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            Cloud Deployment
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            Containerized Kubernetes rollouts, infrastructure-as-code, telemetry
-            alerts, and zero-downtime releases.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Cloud Deployment</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Containerized Kubernetes rollouts, infrastructure-as-code, telemetry alerts, and zero-downtime releases.
           </p>
         </article>
       </div>
@@ -371,47 +147,17 @@
   </main>
 
   <!-- Footer (matches Home & Course Details) -->
-  <footer
-    class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl"
-  >
-    <div
-      class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md"
-    >
+  <footer class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
       <div class="flex flex-col gap-1">
-        <span
-          data-design-text-token="title-md"
-          class="font-title text-title-md text-on-surface"
-          >FDE apps Labs Inc.</span
-        >
-        <span
-          data-design-text-token="body-sm"
-          class="font-body text-body-sm text-on-surface-variant"
-          >548 Market St, San Francisco · hello@fdeapps.dev</span
-        >
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">FDE apps Labs Inc.</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">548 Market St, San Francisco · hello@fdeapps.dev</span>
       </div>
       <div class="flex items-center gap-gutter-lg">
-        <a
-          routerLink="/"
-          fragment="tracks"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Courses</a
-        >
-        <a
-          routerLink="/"
-          fragment="company"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Company</a
-        >
-        <a
-          href="../login/Login.html"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Log in</a
-        >
-        <a
-          href="../signup/Signup.html"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Sign up</a
-        >
+        <a routerLink="/" fragment="tracks" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Courses</a>
+        <a routerLink="/" fragment="company" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Company</a>
+        <a routerLink="/login" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Log in</a>
+        <a routerLink="/signup" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Sign up</a>
       </div>
     </div>
   </footer>

@@ -1,229 +1,89 @@
 <div class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
-  <!-- Top Navigation (matches Home) -->
-  <header
-    class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant"
-  >
-    <div
-      class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md"
-    >
-      <a
-        routerLink="/"
-        class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
-      >
-        <span
-          class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center"
-        >
-          <span class="material-symbols-outlined text-[20px]" aria-hidden="true"
-            >terminal</span
-          >
+<!-- Top Navigation (matches Home) -->
+  <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a routerLink="/" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <span class="w-9 h-9 rounded-md bg-surface-container flex items-center justify-center">
+          <svg width="22" height="26" viewBox="0 0 100 112" fill="none" aria-hidden="true">
+            <polygon points="50,2 96,28 73,41 50,28 27,41 4,28" fill="#1D3853"></polygon>
+            <polygon points="4,28 27,41 27,68 50,81 50,110 4,84" fill="#0F2135"></polygon>
+            <polygon points="96,28 96,84 50,110 50,81 73,68 73,41" fill="#2C5278"></polygon>
+            <polygon points="27,41 50,28 50,55 27,68" fill="#2C5278"></polygon>
+            <polygon points="50,28 73,41 73,68 50,55" fill="#0F2135"></polygon>
+            <polygon points="27,68 50,55 73,68 50,81" fill="#1D3853"></polygon>
+          </svg>
         </span>
-        <span
-          data-design-text-token="headline-sm"
-          class="font-headline text-headline-sm text-on-surface"
-          >FDE apps</span
-        >
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm font-semibold lowercase tracking-wide text-on-surface">fde apps</span>
       </a>
 
-      <nav
-        aria-label="Primary navigation"
-        class="hidden md:flex items-center gap-gutter-lg"
-      >
-        <a
-          routerLink="/"
-          fragment="tracks"
-          class="font-label text-label-lg text-primary transition-colors duration-state-change"
-          >Courses</a
-        >
-        <a
-          routerLink="/"
-          fragment="company"
-          class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
-          >Company</a
-        >
-        <a
-          href="../main-workspace/MainWorkspace.html"
-          class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
-          >Workspace</a
-        >
-      </nav>
-
       <div class="flex items-center gap-gutter-sm">
-        <a
-          href="../login/Login.html"
-          data-component-id="button-secondary"
-          data-component-type="button"
-          data-component-variant="secondary"
-          class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change"
-        >
+        <a routerLink="/login" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Log in</span>
         </a>
-        <a
-          href="../signup/Signup.html"
-          data-component-id="button-primary"
-          data-component-type="button"
-          data-component-variant="primary"
-          class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change"
-        >
+        <a routerLink="/signup" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Sign up</span>
         </a>
       </div>
     </div>
   </header>
 
-  <main
-    class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl"
-  >
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
     <!-- Breadcrumb Back Link -->
     <div>
-      <a
-        routerLink="/"
-        fragment="tracks"
-        class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
-      >
-        <span class="material-symbols-outlined text-[18px]" aria-hidden="true"
-          >arrow_back</span
-        >
+      <a routerLink="/" fragment="courses" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
         <span data-design-text-token="label-lg">Back to all courses</span>
       </a>
     </div>
 
     <!-- Course Details Hero: Title with Description Below -->
-    <section
-      class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start"
-    >
+    <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
       <div class="lg:col-span-8 flex flex-col gap-gutter-md">
         <div class="flex flex-wrap items-center gap-gutter-sm">
-          <span
-            data-design-text-token="label-md"
-            class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-md"
-            >Web Engineering</span
-          >
-          <span
-            data-design-text-token="label-md"
-            class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-md"
-            >Beginner · 12 modules</span
-          >
+          <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-md">FDE Engineering</span>
+          <span data-design-text-token="label-md" class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label text-label-md">Track 01 · 12 modules</span>
         </div>
 
         <!-- Course Title -->
-        <h1
-          data-design-text-token="headline-lg"
-          class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance"
-        >
-          Full-Stack TypeScript &amp; React
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+          Learn FDE Engineering
         </h1>
 
         <!-- Course Description directly below Title -->
-        <p
-          data-design-text-token="body-lg"
-          class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty"
-        >
-          Build type-safe APIs, predictable React state machines, and end-to-end
-          validated forms from scratch inside an interactive browser lab with
-          automated test feedback and an integrated AI tutor.
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+          Learn by building real-world AI applications. Follow structured FDE roadmaps, complete technical courses, practice in hands-on browser labs, and ship real-world projects.
         </p>
 
         <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
-          <a
-            href="../main-workspace/MainWorkspace.html"
-            data-component-id="button-primary"
-            data-component-type="button"
-            data-component-variant="primary"
-            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change"
-          >
-            <span
-              class="material-symbols-outlined text-[18px]"
-              aria-hidden="true"
-              >play_arrow</span
-            >
-            <span data-design-text-token="label-lg"
-              >Start course in workspace</span
-            >
+          <a routerLink="/main-workspace" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="label-lg">Start learning in workspace</span>
           </a>
-          <a
-            href="../signup/Signup.html"
-            data-component-id="button-secondary"
-            data-component-type="button"
-            data-component-variant="secondary"
-            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change"
-          >
+          <a routerLink="/signup" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
             <span data-design-text-token="label-lg">Create free account</span>
           </a>
         </div>
       </div>
 
       <!-- Course Metadata Summary Box -->
-      <aside
-        class="lg:col-span-4 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md"
-      >
-        <h2
-          data-design-text-token="title-md"
-          class="font-title text-title-md text-on-surface"
-        >
-          Course specifications
-        </h2>
+      <aside class="lg:col-span-4 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Track specifications</h2>
         <dl class="flex flex-col gap-gutter-sm">
-          <div
-            class="flex items-center justify-between py-2 border-b border-outline-variant"
-          >
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Total duration
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface tabular-nums"
-            >
-              8h 20m
-            </dd>
+          <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">FDE Roadmaps</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">4 learning paths</dd>
           </div>
-          <div
-            class="flex items-center justify-between py-2 border-b border-outline-variant"
-          >
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Hands-on labs
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface tabular-nums"
-            >
-              24 exercises
-            </dd>
+          <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Technical Courses</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">12 core modules</dd>
           </div>
-          <div
-            class="flex items-center justify-between py-2 border-b border-outline-variant"
-          >
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Lead instructor
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface"
-            >
-              Marcus Vance
-            </dd>
+          <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Hands-on Labs</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">24 browser labs</dd>
           </div>
           <div class="flex items-center justify-between py-2">
-            <dt
-              data-design-text-token="body-sm"
-              class="font-body text-body-sm text-on-surface-variant"
-            >
-              Prerequisites
-            </dt>
-            <dd
-              data-design-text-token="label-lg"
-              class="font-label text-label-lg text-on-surface"
-            >
-              Basic JavaScript
-            </dd>
+            <dt data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Real-world Projects</dt>
+            <dd data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">4 capstone builds</dd>
           </div>
         </dl>
       </aside>
@@ -232,139 +92,54 @@
     <!-- Curriculum Syllabus -->
     <section class="flex flex-col gap-gutter-md">
       <div>
-        <h2
-          data-design-text-token="headline-md"
-          class="font-headline text-headline-md text-on-surface"
-        >
-          Syllabus &amp; Modules
-        </h2>
-        <p
-          data-design-text-token="body-md"
-          class="font-body text-body-md text-on-surface-variant mt-1"
-        >
-          Each module pairs concise architectural notes with unit-tested coding
-          challenges.
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Curriculum &amp; Track Pillars</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">
+          Every pillar pairs structured FDE engineering lessons with hands-on AI application labs.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-primary"
-              >Modules 1–3</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant tabular-nums"
-              >6 labs</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">01 · FDE Roadmaps</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">6 labs</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            Strict TypeScript &amp; Schema Contracts
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            Discriminated unions, type narrowing, and runtime validation shared
-            between client and server.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">FDE Roadmaps &amp; Foundations</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Structured engineering paths covering LLM systems, full-stack architecture, and production workflows.
           </p>
         </article>
 
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-primary"
-              >Modules 4–6</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant tabular-nums"
-              >6 labs</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">02 · Technical Courses</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">6 labs</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            React State Machines &amp; Async Data
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            Deterministic UI state transitions, optimistic updates, and
-            cancellation-safe data fetching.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Technical Courses &amp; APIs</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Deep-dive lessons on TypeScript, Python AI pipelines, vector retrieval, and resilient service design.
           </p>
         </article>
 
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-primary"
-              >Modules 7–9</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant tabular-nums"
-              >6 labs</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">03 · Hands-on Labs</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">6 labs</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            API Middleware &amp; Rate Limiting
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            Implement sliding-window rate limiters, structured error envelopes,
-            and auth session guards.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Hands-on Interactive Labs</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Browser-native coding sandboxes with automated test suites, real-time feedback, and architecture checks.
           </p>
         </article>
 
-        <article
-          class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full"
-        >
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
           <div class="flex items-center justify-between">
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-primary"
-              >Modules 10–12</span
-            >
-            <span
-              data-design-text-token="label-md"
-              class="font-label text-label-md text-on-surface-variant tabular-nums"
-              >6 labs</span
-            >
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">04 · Real-world Projects</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums">6 labs</span>
           </div>
-          <h3
-            data-design-text-token="headline-sm"
-            class="font-headline text-headline-sm text-on-surface"
-          >
-            End-to-End Testing &amp; Deployment
-          </h3>
-          <p
-            data-design-text-token="body-md"
-            class="font-body text-body-md text-on-surface-variant"
-          >
-            Integration test suites, zero-downtime release checks, and
-            production telemetry hooks.
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Real-world AI Projects</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Ship end-to-end production AI applications with monitoring, deployment, and customer-ready polish.
           </p>
         </article>
       </div>
@@ -372,47 +147,17 @@
   </main>
 
   <!-- Footer (matches Home) -->
-  <footer
-    class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl"
-  >
-    <div
-      class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md"
-    >
+  <footer class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
       <div class="flex flex-col gap-1">
-        <span
-          data-design-text-token="title-md"
-          class="font-title text-title-md text-on-surface"
-          >FDE apps Labs Inc.</span
-        >
-        <span
-          data-design-text-token="body-sm"
-          class="font-body text-body-sm text-on-surface-variant"
-          >548 Market St, San Francisco · hello@fdeapps.dev</span
-        >
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">FDE apps Labs Inc.</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">548 Market St, San Francisco · hello@fdeapps.dev</span>
       </div>
       <div class="flex items-center gap-gutter-lg">
-        <a
-          routerLink="/"
-          fragment="tracks"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Courses</a
-        >
-        <a
-          routerLink="/"
-          fragment="company"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Company</a
-        >
-        <a
-          href="../login/Login.html"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Log in</a
-        >
-        <a
-          href="../signup/Signup.html"
-          class="font-body text-body-sm text-on-surface-variant hover:text-on-surface"
-          >Sign up</a
-        >
+        <a routerLink="/" fragment="courses" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Courses</a>
+        <a routerLink="/" fragment="company" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Company</a>
+        <a routerLink="/login" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Log in</a>
+        <a routerLink="/signup" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Sign up</a>
       </div>
     </div>
   </footer>

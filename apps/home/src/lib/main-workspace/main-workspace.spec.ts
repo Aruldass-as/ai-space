@@ -49,4 +49,43 @@ describe('MainWorkspace', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('a[href="/assessment"]')).toBeTruthy();
   });
+
+  it('should hide the course list panel', () => {
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled.querySelector<HTMLButtonElement>('#toggle-course-panel')?.click();
+    fixture.detectChanges();
+
+    expect(compiled.querySelector('#course-list-panel')?.hasAttribute('hidden')).toBe(
+      true,
+    );
+    expect(compiled.querySelector('#course-toggle-label')?.textContent).toContain(
+      'Show courses',
+    );
+  });
+
+  it('should hide the AI tool panel', () => {
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled.querySelector<HTMLButtonElement>('#toggle-ai-panel')?.click();
+    fixture.detectChanges();
+
+    expect(compiled.querySelector('#ai-tool-panel')?.hasAttribute('hidden')).toBe(
+      true,
+    );
+    expect(compiled.querySelector('#ai-toggle-label')?.textContent).toContain(
+      'Show AI tool',
+    );
+  });
+
+  it('should show the second lesson page', () => {
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled
+      .querySelector<HTMLButtonElement>('.page-btn[data-page-target="2"]')
+      ?.click();
+    fixture.detectChanges();
+
+    expect(compiled.textContent).toContain('11. Integration Test Suites');
+    expect(compiled.querySelector('.page-range')?.textContent).toContain(
+      '11–12 of 12',
+    );
+  });
 });
