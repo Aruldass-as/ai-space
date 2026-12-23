@@ -55,9 +55,7 @@
     },
     "esbuild": {
       "executor": "@angular/build:application",
-      "outputs": [
-        "{options.outputPath}"
-      ],
+      "outputs": ["{options.outputPath}"],
       "defaultConfiguration": "production",
       "options": {
         "outputPath": "dist/apps/shell",
@@ -69,12 +67,8 @@
             "input": "apps/shell/public"
           }
         ],
-        "styles": [
-          "apps/shell/src/styles.css"
-        ],
-        "polyfills": [
-          "es-module-shims"
-        ],
+        "styles": ["apps/shell/src/styles.css"],
+        "polyfills": ["es-module-shims"],
         "browser": "apps/shell/src/main.ts"
       },
       "configurations": {
@@ -89,6 +83,12 @@
               "type": "anyComponentStyle",
               "maximumWarning": "4kb",
               "maximumError": "8kb"
+            }
+          ],
+          "fileReplacements": [
+            {
+              "replace": "apps/shell/src/environments/environment.ts",
+              "with": "apps/shell/src/environments/environment.prod.ts"
             }
           ],
           "outputHashing": "all"
