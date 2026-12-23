@@ -1,5 +1,4 @@
-
-FROM node:22-alpine AS build
+FROM node:24-alpine AS build
 
 WORKDIR /app
 
@@ -9,13 +8,15 @@ RUN npm ci
 
 COPY . .
 
-RUN npm run build
+ENV NX_DAEMON=false
+
+RUN npx nx run shell:build
 
 FROM nginx:alpine
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-COPY dist/ai-space/browser /usr/share/nginx/html
+COPY --from=build /app/dist/apps/shell/browser /usr/share/nginx/html
 
 EXPOSE 80
 
